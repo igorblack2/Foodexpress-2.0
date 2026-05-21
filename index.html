@@ -1,0 +1,1947 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FoodExpress - Delivery Online de comida deliciosa. Peça agora pelo WhatsApp!">
+    <meta name="keywords" content="delivery, comida, restaurante, online, pedido, whatsapp">
+    <meta name="author" content="FoodExpress">
+    <title>FoodExpress - Delivery Online</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="script.js">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==================== LOADER ==================== -->
+    <div id="loader" class="loader-container">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Carregando FoodExpress...</p>
+        </div>
+    </div>
+
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header id="header" class="header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <div class="header-contact">
+                    <span><i class="fas fa-phone-alt"></i> (55) 61 99447-9651</span>
+                    <span><i class="fas fa-envelope"></i>igormoraisblack2@gmail.com</span>
+                </div>
+                <div class="header-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <div class="container navbar-content">
+                <a href="#" class="navbar-logo">
+                    <span class="logo-icon"><i class="fas fa-utensils"></i></span>
+                    <span class="logo-text">Food<span class="logo-highlight">Express</span></span>
+                </a>
+
+                <div class="navbar-search">
+                    <input type="text" id="searchInput" placeholder="Buscar produtos..." class="search-input">
+                    <button class="search-btn" aria-label="Buscar">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+
+                <ul class="navbar-menu" id="navbarMenu">
+                    <li><a href="#home" class="nav-link active" data-section="home">Início</a></li>
+                    <li><a href="#categorias" class="nav-link" data-section="categorias">Categorias</a></li>
+                    <li><a href="#cardapio" class="nav-link" data-section="cardapio">Cardápio</a></li>
+                    <li><a href="#entrega" class="nav-link" data-section="entrega">Entrega</a></li>
+                    <li><a href="#sobre" class="nav-link" data-section="sobre">Sobre</a></li>
+                    <li><a href="#contato" class="nav-link" data-section="contato">Contato</a></li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <button class="cart-btn" id="cartBtn" aria-label="Carrinho">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                        <span class="menu-bar"></span>
+                        <span class="menu-bar"></span>
+                        <span class="menu-bar"></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-badge">
+                    <i class="fas fa-fire"></i> Delivery Rápido &amp; Quente
+                </span>
+                <h1 class="hero-title">
+                    Comida Deliciosa
+                    <span class="hero-title-highlight">Entregue na<br>Sua Porta</span>
+                </h1>
+                <p class="hero-description">
+                    Peça suas refeições favoritas com apenas alguns cliques. 
+                    Ingredientes frescos, sabores incríveis e entrega rápida 
+                    direto na sua casa. Qualidade que você pode provar!
+                </p>
+                <div class="hero-buttons">
+                    <a href="#cardapio" class="btn btn-primary">
+                        <i class="fas fa-book-open"></i> Ver Cardápio
+                    </a>
+                    <a href="#entrega" class="btn btn-outline">
+                        <i class="fas fa-map-marker-alt"></i> Área de Entrega
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5000">0</span>
+                        <span class="stat-label">Pedidos/Mês</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="150">0</span>
+                        <span class="stat-label">Pratos</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="4800">0</span>
+                        <span class="stat-label">Avaliações 5★</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-img-container">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&h=600&fit=crop" 
+                         alt="Comida deliciosa - FoodExpress" 
+                         class="hero-main-img"
+                         loading="eager">
+                    <div class="floating-badge badge-1">
+                        <i class="fas fa-clock"></i>
+                        <span>30 min</span>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fas fa-star"></i>
+                        <span>4.9</span>
+                    </div>
+                    <div class="floating-badge badge-3">
+                        <i class="fas fa-truck"></i>
+                        <span>Frete Grátis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 60L48 55C96 50 192 40 288 45C384 50 480 70 576 75C672 80 768 70 864 60C960 50 1056 40 1152 45C1248 50 1344 70 1392 80L1440 90V120H1392C1344 120 1248 120 1152 120C1056 120 960 120 864 120C768 120 672 120 576 120C480 120 384 120 288 120C192 120 96 120 48 120H0V60Z" fill="var(--bg-secondary)"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ==================== PROMOÇÕES BANNER ==================== -->
+    <section class="promo-banner">
+        <div class="container promo-scroll">
+            <div class="promo-item">
+                <i class="fas fa-percent"></i>
+                <span>20% OFF no primeiro pedido!</span>
+            </div>
+            <div class="promo-item">
+                <i class="fas fa-truck"></i>
+                <span>Frete grátis acima de R$50</span>
+            </div>
+            <div class="promo-item">
+                <i class="fas fa-clock"></i>
+                <span>Entrega em até 40 minutos</span>
+            </div>
+            <div class="promo-item">
+                <i class="fas fa-shield-alt"></i>
+                <span>Pagamento 100% seguro</span>
+            </div>
+            <div class="promo-item">
+                <i class="fas fa-gift"></i>
+                <span>Cupom: PRIMEIRA20</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CATEGORIAS ==================== -->
+    <section id="categorias" class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Explore</span>
+                <h2 class="section-title">Nossas Categorias</h2>
+                <p class="section-description">
+                    Escolha entre diversas categorias de alimentos preparados com carinho e qualidade.
+                </p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="categories-grid" id="categoriesGrid">
+                <!-- Categoria 1 - Hambúrgueres -->
+                <div class="category-card" data-category="hamburgueres">
+                    <div class="category-icon">
+                        <i class="fas fa-hamburger"></i>
+                    </div>
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300&h=200&fit=crop" 
+                             alt="Hambúrgueres" loading="lazy">
+                    </div>
+                    <h3 class="category-name">Hambúrgueres</h3>
+                    <p class="category-count">24 itens</p>
+                    <a href="#cardapio" class="category-link" onclick="filterByCategory('hamburgueres')">
+                        Ver itens <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Categoria 2 - Pizzas -->
+                <div class="category-card" data-category="pizzas">
+                    <div class="category-icon">
+                        <i class="fas fa-pizza-slice"></i>
+                    </div>
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=300&h=200&fit=crop" 
+                             alt="Pizzas" loading="lazy">
+                    </div>
+                    <h3 class="category-name">Pizzas</h3>
+                    <p class="category-count">18 itens</p>
+                    <a href="#cardapio" class="category-link" onclick="filterByCategory('pizzas')">
+                        Ver itens <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Categoria 3 - Sushi -->
+                <div class="category-card" data-category="sushi">
+                    <div class="category-icon">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=300&h=200&fit=crop" 
+                             alt="Sushi" loading="lazy">
+                    </div>
+                    <h3 class="category-name">Sushi &amp; Sashimi</h3>
+                    <p class="category-count">15 itens</p>
+                    <a href="#cardapio" class="category-link" onclick="filterByCategory('sushi')">
+                        Ver itens <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Categoria 4 - Massas -->
+                <div class="category-card" data-category="massas">
+                    <div class="category-icon">
+                        <i class="fas fa-bacon"></i>
+                    </div>
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=300&h=200&fit=crop" 
+                             alt="Massas" loading="lazy">
+                    </div>
+                    <h3 class="category-name">Massas</h3>
+                    <p class="category-count">12 itens</p>
+                    <a href="#cardapio" class="category-link" onclick="filterByCategory('massas')">
+                        Ver itens <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Categoria 5 - Saladas -->
+                <div class="category-card" data-category="saladas">
+                    <div class="category-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=300&h=200&fit=crop" 
+                             alt="Saladas" loading="lazy">
+                    </div>
+                    <h3 class="category-name">Saladas</h3>
+                    <p class="category-count">10 itens</p>
+                    <a href="#cardapio" class="category-link" onclick="filterByCategory('saladas')">
+                        Ver itens <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Categoria 6 - Sobremesas -->
+                <div class="category-card" data-category="sobremesas">
+                    <div class="category-icon">
+                        <i class="fas fa-ice-cream"></i>
+                    </div>
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=300&h=200&fit=crop" 
+                             alt="Sobremesas" loading="lazy">
+                    </div>
+                    <h3 class="category-name">Sobremesas</h3>
+                    <p class="category-count">16 itens</p>
+                    <a href="#cardapio" class="category-link" onclick="filterByCategory('sobremesas')">
+                        Ver itens <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Categoria 7 - Bebidas -->
+                <div class="category-card" data-category="bebidas">
+                    <div class="category-icon">
+                        <i class="fas fa-glass-cheers"></i>
+                    </div>
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=300&h=200&fit=crop" 
+                             alt="Bebidas" loading="lazy">
+                    </div>
+                    <h3 class="category-name">Bebidas</h3>
+                    <p class="category-count">20 itens</p>
+                    <a href="#cardapio" class="category-link" onclick="filterByCategory('bebidas')">
+                        Ver itens <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Categoria 8 - Churrasco -->
+                <div class="category-card" data-category="churrasco">
+                    <div class="category-icon">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=300&h=200&fit=crop" 
+                             alt="Churrasco" loading="lazy">
+                    </div>
+                    <h3 class="category-name">Churrasco</h3>
+                    <p class="category-count">14 itens</p>
+                    <a href="#cardapio" class="category-link" onclick="filterByCategory('churrasco')">
+                        Ver itens <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Categoria 9 - Marmitas -->
+                <div class="category-card" data-category="marmitas">
+                    <div class="category-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&h=200&fit=crop" 
+                             alt="Marmitas" loading="lazy">
+                    </div>
+                    <h3 class="category-name">Marmitas</h3>
+                    <p class="category-count">8 itens</p>
+                    <a href="#cardapio" class="category-link" onclick="filterByCategory('marmitas')">
+                        Ver itens <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CARDÁPIO DIGITAL ==================== -->
+    <section id="cardapio" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Delícias</span>
+                <h2 class="section-title">Cardápio Digital</h2>
+                <p class="section-description">
+                    Confira nossos produtos e adicione ao carrinho. Peça agora!
+                </p>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Filtros do Cardápio -->
+            <div class="menu-filters" id="menuFilters">
+                <button class="filter-btn active" data-filter="todos">
+                    <i class="fas fa-th"></i> Todos
+                </button>
+                <button class="filter-btn" data-filter="hamburgueres">
+                    <i class="fas fa-hamburger"></i> Hambúrgueres
+                </button>
+                <button class="filter-btn" data-filter="pizzas">
+                    <i class="fas fa-pizza-slice"></i> Pizzas
+                </button>
+                <button class="filter-btn" data-filter="sushi">
+                    <i class="fas fa-fish"></i> Sushi
+                </button>
+                <button class="filter-btn" data-filter="massas">
+                    <i class="fas fa-bacon"></i> Massas
+                </button>
+                <button class="filter-btn" data-filter="saladas">
+                    <i class="fas fa-leaf"></i> Saladas
+                </button>
+                <button class="filter-btn" data-filter="sobremesas">
+                    <i class="fas fa-ice-cream"></i> Sobremesas
+                </button>
+                <button class="filter-btn" data-filter="bebidas">
+                    <i class="fas fa-glass-cheers"></i> Bebidas
+                </button>
+                <button class="filter-btn" data-filter="churrasco">
+                    <i class="fas fa-drumstick-bite"></i> Churrasco
+                </button>
+                <button class="filter-btn" data-filter="marmitas">
+                    <i class="fas fa-box-open"></i> Marmitas
+                </button>
+            </div>
+
+            <!-- Grid de Produtos -->
+            <div class="menu-grid" id="menuGrid">
+
+                <!-- Produto 1 -->
+                <div class="menu-card" data-category="hamburgueres" data-name="Smash Burger Clássico" data-price="28.90">
+                    <div class="card-badge badge-popular">Popular</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop" 
+                             alt="Smash Burger Clássico" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Smash Burger Clássico', 28.90, 'hamburgueres')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span class="rating-count">(124)</span>
+                        </div>
+                        <h3 class="card-title">Smash Burger Clássico</h3>
+                        <p class="card-description">
+                            Pão brioche, blend 150g, queijo cheddar, alface, tomate e molho especial.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>28,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Smash Burger Clássico', 28.90, 'hamburgueres', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="menu-card" data-category="hamburgueres" data-name="Burger Bacon Supreme" data-price="34.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400&h=300&fit=crop" 
+                             alt="Burger Bacon Supreme" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Burger Bacon Supreme', 34.90, 'hamburgueres')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="rating-count">(98)</span>
+                        </div>
+                        <h3 class="card-title">Burger Bacon Supreme</h3>
+                        <p class="card-description">
+                            Pão australiano, blend 180g, bacon crocante, queijo, cebola caramelizada.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>34,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Burger Bacon Supreme', 34.90, 'hamburgueres', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="menu-card" data-category="hamburgueres" data-name="Chicken Burger Crispy" data-price="26.90">
+                    <div class="card-badge badge-new">Novo</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=400&h=300&fit=crop" 
+                             alt="Chicken Burger Crispy" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Chicken Burger Crispy', 26.90, 'hamburgueres')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                            <span class="rating-count">(76)</span>
+                        </div>
+                        <h3 class="card-title">Chicken Burger Crispy</h3>
+                        <p class="card-description">
+                            Pão brioche, filé de frango empanado, maionese de ervas, alface americana.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>26,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Chicken Burger Crispy', 26.90, 'hamburgueres', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="menu-card" data-category="pizzas" data-name="Pizza Margherita" data-price="39.90">
+                    <div class="card-badge badge-popular">Popular</div>
+                    <div class="card-image">
+                        <img src="Pizza Margherita.jpg" 
+                             alt="Pizza Margherita" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Pizza Margherita', 39.90, 'pizzas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="rating-count">(210)</span>
+                        </div>
+                        <h3 class="card-title">Pizza Margherita</h3>
+                        <p class="card-description">
+                            Molho de tomate San Marzano, mussarela de búfala, manjericão fresco, azeite.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>39,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Pizza Margherita', 39.90, 'pizzas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 5 -->
+                <div class="menu-card" data-category="pizzas" data-name="Pizza Pepperoni" data-price="44.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400&h=300&fit=crop" 
+                             alt="Pizza Pepperoni" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Pizza Pepperoni', 44.90, 'pizzas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span class="rating-count">(185)</span>
+                        </div>
+                        <h3 class="card-title">Pizza Pepperoni</h3>
+                        <p class="card-description">
+                            Molho de tomate, mussarela, pepperoni artesanal, orégano, azeite trufado.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>44,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Pizza Pepperoni', 44.90, 'pizzas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 6 -->
+                <div class="menu-card" data-category="pizzas" data-name="Pizza Quatro Queijos" data-price="42.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=300&fit=crop" 
+                             alt="Pizza Quatro Queijos" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Pizza Quatro Queijos', 42.90, 'pizzas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                            <span class="rating-count">(156)</span>
+                        </div>
+                        <h3 class="card-title">Pizza Quatro Queijos</h3>
+                        <p class="card-description">
+                            Mussarela, gorgonzola, parmesão, provolone, mel trufado e nozes.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>42,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Pizza Quatro Queijos', 42.90, 'pizzas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 7 -->
+                <div class="menu-card" data-category="sushi" data-name="Combo Sushi 30 peças" data-price="69.90">
+                    <div class="card-badge badge-popular">Popular</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=400&h=300&fit=crop" 
+                             alt="Combo Sushi 30 peças" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Combo Sushi 30 peças', 69.90, 'sushi')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="rating-count">(203)</span>
+                        </div>
+                        <h3 class="card-title">Combo Sushi 30 peças</h3>
+                        <p class="card-description">
+                            10 sashimis, 10 niguiris, 10 uramakis. Acompanha shoyu, wasabi e gengibre.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>69,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Combo Sushi 30 peças', 69.90, 'sushi', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 8 -->
+                <div class="menu-card" data-category="sushi" data-name="Hot Philadelphia 12un" data-price="38.90">
+                    <div class="card-badge badge-new">Novo</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?w=400&h=300&fit=crop" 
+                             alt="Hot Philadelphia" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Hot Philadelphia 12un', 38.90, 'sushi')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.6</span>
+                            <span class="rating-count">(89)</span>
+                        </div>
+                        <h3 class="card-title">Hot Philadelphia 12un</h3>
+                        <p class="card-description">
+                            Sushi empanado e frito com salmão, cream cheese e cebolinha.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>38,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Hot Philadelphia 12un', 38.90, 'sushi', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 9 -->
+                <div class="menu-card" data-category="massas" data-name="Fettuccine Alfredo" data-price="32.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&h=300&fit=crop" 
+                             alt="Fettuccine Alfredo" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Fettuccine Alfredo', 32.90, 'massas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                            <span class="rating-count">(112)</span>
+                        </div>
+                        <h3 class="card-title">Fettuccine Alfredo</h3>
+                        <p class="card-description">
+                            Massa fresca com molho alfredo cremoso, parmesão ralado e noz-moscada.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>32,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Fettuccine Alfredo', 32.90, 'massas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 10 -->
+                <div class="menu-card" data-category="massas" data-name="Lasanha Bolonhesa" data-price="36.90">
+                    <div class="card-badge badge-popular">Popular</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400&h=300&fit=crop" 
+                             alt="Lasanha Bolonhesa" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Lasanha Bolonhesa', 36.90, 'massas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span class="rating-count">(167)</span>
+                        </div>
+                        <h3 class="card-title">Lasanha Bolonhesa</h3>
+                        <p class="card-description">
+                            Camadas de massa fresca, molho bolonhesa, bechamel e queijo gratinado.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>36,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Lasanha Bolonhesa', 36.90, 'massas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 11 -->
+                <div class="menu-card" data-category="saladas" data-name="Salada Caesar" data-price="24.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop" 
+                             alt="Salada Caesar" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Salada Caesar', 24.90, 'saladas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.5</span>
+                            <span class="rating-count">(93)</span>
+                        </div>
+                        <h3 class="card-title">Salada Caesar</h3>
+                        <p class="card-description">
+                            Alface romana, croutons, parmesão, frango grelhado e molho caesar.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>24,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Salada Caesar', 24.90, 'saladas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 12 -->
+                <div class="menu-card" data-category="saladas" data-name="Bowl Açaí Tropical" data-price="22.90">
+                    <div class="card-badge badge-new">Novo</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?w=400&h=300&fit=crop" 
+                             alt="Bowl Açaí Tropical" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Bowl Açaí Tropical', 22.90, 'saladas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="rating-count">(145)</span>
+                        </div>
+                        <h3 class="card-title">Bowl Açaí Tropical</h3>
+                        <p class="card-description">
+                            Açaí batido, banana, granola, morango, coco ralado e mel.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>22,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Bowl Açaí Tropical', 22.90, 'saladas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 13 -->
+                <div class="menu-card" data-category="sobremesas" data-name="Petit Gâteau" data-price="19.90">
+                    <div class="card-badge badge-popular">Popular</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop" 
+                             alt="Petit Gâteau" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Petit Gâteau', 19.90, 'sobremesas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="rating-count">(230)</span>
+                        </div>
+                        <h3 class="card-title">Petit Gâteau</h3>
+                        <p class="card-description">
+                            Bolinho de chocolate com interior cremoso, sorvete de baunilha e frutas.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>19,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Petit Gâteau', 19.90, 'sobremesas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 14 -->
+                <div class="menu-card" data-category="sobremesas" data-name="Cheesecake Frutas Vermelhas" data-price="17.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=400&h=300&fit=crop" 
+                             alt="Cheesecake" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Cheesecake Frutas Vermelhas', 17.90, 'sobremesas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                            <span class="rating-count">(178)</span>
+                        </div>
+                        <h3 class="card-title">Cheesecake Frutas Vermelhas</h3>
+                        <p class="card-description">
+                            Cheesecake cremoso com calda de frutas vermelhas e base de biscoito.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>17,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Cheesecake Frutas Vermelhas', 17.90, 'sobremesas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 15 -->
+                <div class="menu-card" data-category="sobremesas" data-name="Brownie com Sorvete" data-price="15.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=400&h=300&fit=crop" 
+                             alt="Brownie com Sorvete" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Brownie com Sorvete', 15.90, 'sobremesas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.6</span>
+                            <span class="rating-count">(134)</span>
+                        </div>
+                        <h3 class="card-title">Brownie com Sorvete</h3>
+                        <p class="card-description">
+                            Brownie de chocolate belga, sorvete de creme, calda de caramelo e nozes.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>15,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Brownie com Sorvete', 15.90, 'sobremesas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 16 -->
+                <div class="menu-card" data-category="bebidas" data-name="Suco Natural Laranja 500ml" data-price="9.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&h=300&fit=crop" 
+                             alt="Suco Natural" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Suco Natural Laranja 500ml', 9.90, 'bebidas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.5</span>
+                            <span class="rating-count">(87)</span>
+                        </div>
+                        <h3 class="card-title">Suco Natural Laranja 500ml</h3>
+                        <p class="card-description">
+                            Suco de laranja natural, feito na hora, sem açúcar adicionado.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>9,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Suco Natural Laranja 500ml', 9.90, 'bebidas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 17 -->
+                <div class="menu-card" data-category="bebidas" data-name="Milkshake Chocolate" data-price="16.90">
+                    <div class="card-badge badge-popular">Popular</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&h=300&fit=crop" 
+                             alt="Milkshake Chocolate" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Milkshake Chocolate', 16.90, 'bebidas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span class="rating-count">(156)</span>
+                        </div>
+                        <h3 class="card-title">Milkshake Chocolate</h3>
+                        <p class="card-description">
+                            Milkshake cremoso de chocolate belga com chantilly e calda.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>16,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Milkshake Chocolate', 16.90, 'bebidas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 18 -->
+                <div class="menu-card" data-category="churrasco" data-name="Picanha na Brasa 400g" data-price="54.90">
+                    <div class="card-badge badge-popular">Popular</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=400&h=300&fit=crop" 
+                             alt="Picanha na Brasa" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Picanha na Brasa 400g', 54.90, 'churrasco')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="rating-count">(198)</span>
+                        </div>
+                        <h3 class="card-title">Picanha na Brasa 400g</h3>
+                        <p class="card-description">
+                            Picanha premium grelhada no ponto, acompanha farofa, vinagrete e pão de alho.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>54,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Picanha na Brasa 400g', 54.90, 'churrasco', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 19 -->
+                <div class="menu-card" data-category="churrasco" data-name="Costela BBQ 500g" data-price="49.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=400&h=300&fit=crop" 
+                             alt="Costela BBQ" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Costela BBQ 500g', 49.90, 'churrasco')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span class="rating-count">(142)</span>
+                        </div>
+                        <h3 class="card-title">Costela BBQ 500g</h3>
+                        <p class="card-description">
+                            Costela defumada por 8h com molho BBQ artesanal, coleslaw e batata rústica.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>49,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Costela BBQ 500g', 49.90, 'churrasco', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 20 -->
+                <div class="menu-card" data-category="marmitas" data-name="Marmita Fit Frango" data-price="21.90">
+                    <div class="card-badge badge-new">Novo</div>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" 
+                             alt="Marmita Fit Frango" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Marmita Fit Frango', 21.90, 'marmitas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.6</span>
+                            <span class="rating-count">(103)</span>
+                        </div>
+                        <h3 class="card-title">Marmita Fit Frango</h3>
+                        <p class="card-description">
+                            Arroz integral, frango grelhado, brócolis, cenoura e batata-doce.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>21,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Marmita Fit Frango', 21.90, 'marmitas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 21 -->
+                <div class="menu-card" data-category="marmitas" data-name="Marmita Completa" data-price="25.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1590779033100-9f60a05a013d?w=400&h=300&fit=crop" 
+                             alt="Marmita Completa" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Marmita Completa', 25.90, 'marmitas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                            <span class="rating-count">(167)</span>
+                        </div>
+                        <h3 class="card-title">Marmita Completa</h3>
+                        <p class="card-description">
+                            Arroz, feijão, bife acebolado, salada, farofa e batata frita.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>25,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Marmita Completa', 25.90, 'marmitas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 22 -->
+                <div class="menu-card" data-category="bebidas" data-name="Refrigerante 2L" data-price="8.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=400&h=300&fit=crop" 
+                             alt="Refrigerante 2L" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Refrigerante 2L', 8.90, 'bebidas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.3</span>
+                            <span class="rating-count">(65)</span>
+                        </div>
+                        <h3 class="card-title">Refrigerante 2L</h3>
+                        <p class="card-description">
+                            Coca-Cola, Guaraná Antarctica ou Fanta Laranja. Escolha o seu!
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>8,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Refrigerante 2L', 8.90, 'bebidas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <!-- Produto 24 -->
+                <div class="menu-card" data-category="churrasco" data-name="Fraldinha Defumada" data-price="46.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop" 
+                             alt="Fraldinha Defumada" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Fraldinha Defumada', 46.90, 'churrasco')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span class="rating-count">(121)</span>
+                        </div>
+                        <h3 class="card-title">Fraldinha Defumada</h3>
+                        <p class="card-description">
+                            Fraldinha defumada por 6h, acompanha mandioca, chimichurri e pão de alho.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>46,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Fraldinha Defumada', 46.90, 'churrasco', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 25 -->
+                <div class="menu-card" data-category="bebidas" data-name="Água Mineral 500ml" data-price="3.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=400&h=300&fit=crop" 
+                             alt="Água Mineral" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Água Mineral 500ml', 3.90, 'bebidas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.4</span>
+                            <span class="rating-count">(45)</span>
+                        </div>
+                        <h3 class="card-title">Água Mineral 500ml</h3>
+                        <p class="card-description">
+                            Água mineral sem gás ou com gás. Fonte natural.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>3,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Água Mineral 500ml', 3.90, 'bebidas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 26 -->
+                <div class="menu-card" data-category="sobremesas" data-name="Pudim de Leite" data-price="14.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=400&h=300&fit=crop" 
+                             alt="Pudim de Leite" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Pudim de Leite', 14.90, 'sobremesas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span class="rating-count">(189)</span>
+                        </div>
+                        <h3 class="card-title">Pudim de Leite</h3>
+                        <p class="card-description">
+                            Pudim de leite condensado cremoso com calda de caramelo artesanal.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>14,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Pudim de Leite', 14.90, 'sobremesas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 27 -->
+                <div class="menu-card" data-category="pizzas" data-name="Pizza Calabresa" data-price="38.90">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=400&h=300&fit=crop" 
+                             alt="Pizza Calabresa" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="card-quick-view" onclick="openProductModal('Pizza Calabresa', 38.90, 'pizzas')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.6</span>
+                            <span class="rating-count">(145)</span>
+                        </div>
+                        <h3 class="card-title">Pizza Calabresa</h3>
+                        <p class="card-description">
+                            Molho de tomate, mussarela, calabresa fatiada, cebola roxa e azeitonas.
+                        </p>
+                        <div class="card-footer">
+                            <span class="card-price">
+                                <small>R$</small>38,90
+                            </span>
+                            <div class="card-actions">
+                                <div class="quantity-control">
+                                    <button class="qty-btn qty-minus" onclick="changeQty(this, -1)">-</button>
+                                    <span class="qty-value">1</span>
+                                    <button class="qty-btn qty-plus" onclick="changeQty(this, 1)">+</button>
+                                </div>
+                                <button class="add-cart-btn" onclick="addToCart('Pizza Calabresa', 38.90, 'pizzas', this)">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <!-- ==================== ÁREA DE ENTREGA ==================== -->
+    <section id="entrega" class="delivery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Localização</span>
+                <h2 class="section-title">Área de Entrega</h2>
+                <p class="section-description">
+                    Verifique se seu endereço está dentro da nossa área de cobertura.
+                </p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="delivery-container">
+                <div class="delivery-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h3>Mapa Interativo</h3>
+                        <p>Nossa área de entrega abrange toda a região metropolitana</p>
+                        <div class="map-legend">
+                            <div class="legend-item">
+                                <span class="legend-dot dot-green"></span>
+                                <span>Até 3km - R$5,00</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot dot-yellow"></span>
+                                <span>3km a 7km - R$8,00</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot dot-red"></span>
+                                <span>7km a 12km - R$12,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="delivery-info">
+                    <h3 class="delivery-info-title">
+                        <i class="fas fa-truck"></i> Consulte seu CEP
+                    </h3>
+                    <form id="deliveryForm" class="delivery-form">
+                        <div class="form-group">
+                            <label for="cepInput">
+                                <i class="fas fa-map-pin"></i> Digite seu CEP:
+                            </label>
+                            <input type="text" id="cepInput" placeholder="00000-000" maxlength="9" required>
+                            <span class="cep-error" id="cepError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-search-location"></i> Consultar CEP
+                        </button>
+                    </form>
+
+                    <div id="deliveryResult" class="delivery-result" style="display: none;">
+                        <!-- Resultado dinâmico -->
+                    </div>
+
+                    <div class="delivery-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Horário de Funcionamento</h4>
+                                <p>Seg a Sex: 10h às 23h</p>
+                                <p>Sáb e Dom: 11h às 00h</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-stopwatch"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Tempo Médio de Entrega</h4>
+                                <p>30 a 50 minutos</p>
+                                <p>*Varia conforme distância</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-gift"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Frete Grátis</h4>
+                                <p>Pedidos acima de R$50,00</p>
+                                <p>*Até 5km de distância</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-credit-card"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Formas de Pagamento</h4>
+                                <p>PIX, Cartão, Dinheiro</p>
+                                <p>*Troco disponível</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SOBRE NÓS ==================== -->
+    <section id="sobre" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&h=500&fit=crop" 
+                         alt="Sobre o FoodExpress" loading="lazy">
+                    <div class="about-experience">
+                        <span class="exp-number">10+</span>
+                        <span class="exp-text">Anos de<br>Experiência</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-subtitle">Quem Somos</span>
+                    <h2 class="section-title">A Melhor Experiência em Delivery</h2>
+                    <p class="about-description">
+                        O FoodExpress nasceu da paixão por comida boa e da vontade de levar 
+                        qualidade até a sua casa. Trabalhamos com ingredientes frescos e 
+                        selecionados, preparados por chefs experientes que entendem que cada 
+                        refeição é uma experiência única.
+                    </p>
+                    <p class="about-description">
+                        Nossa missão é proporcionar praticidade sem abrir mão do sabor. 
+                        Cada pedido é preparado com carinho e entregue na temperatura ideal 
+                        para que você aproveite cada mordida como se estivesse no restaurante.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ingredientes frescos e selecionados</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Chefs profissionais experientes</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Embalagens térmicas especiais</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Entrega rápida e segura</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Atendimento humanizado 24/7</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Programa de fidelidade com pontos</span>
+                        </div>
+                    </div>
+                    <a href="#contato" class="btn btn-primary">
+                        <i class="fas fa-comments"></i> Fale Conosco
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DEPOIMENTOS ==================== -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Avaliações</span>
+                <h2 class="section-title">O Que Nossos Clientes Dizem</h2>
+                <p class="section-description">
+                    Veja o que quem já pediu acha do nosso serviço.
+                </p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop" 
+                                 alt="Maria Silva" loading="lazy">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Maria Silva</h4>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Comida incrível e entrega super rápida! O hambúrguer chegou quentinho 
+                        e saboroso. Com certeza vou pedir novamente. Recomendo demais!"
+                    </p>
+                    <span class="testimonial-date">Há 2 dias</span>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop" 
+                                 alt="João Santos" loading="lazy">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>João Santos</h4>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "A pizza marginal é simplesmente perfeita! Massa crocante, ingredientes 
+                        frescos e o molho é divino. Melhor pizzaria delivery da região!"
+                    </p>
+                    <span class="testimonial-date">Há 5 dias</span>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop" 
+                                 alt="Ana Oliveira" loading="lazy">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Ana Oliveira</h4>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Peço toda semana pelo WhatsApp, super prático! O atendimento é 
+                        excelente e a comida sempre vem impecável. Nota 10!"
+                    </p>
+                    <span class="testimonial-date">Há 1 semana</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTATO ==================== -->
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Contato</span>
+                <h2 class="section-title">Entre em Contato</h2>
+                <p class="section-description">
+                    Tem alguma dúvida ou sugestão? Fale conosco!
+                </p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Endereço</h4>
+                            <p>Rua da Gastronomia, 123 - Centro</p>
+                            <p>São Paulo - SP, 01000-000</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefone</h4>
+                            <p>(11) 99999-9999</p>
+                            <p>(11) 3333-4444</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>E-mail</h4>
+                            <p>contato@foodexpress.com</p>
+                            <p>suporte@foodexpress.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <p>(11) 99999-9999</p>
+                            <p>Seg a Dom: 10h às 00h</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactName">Nome Completo</label>
+                                <input type="text" id="contactName" placeholder="Seu nome" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactPhone">Telefone</label>
+                                <input type="tel" id="contactPhone" placeholder="(00) 00000-0000" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">E-mail</label>
+                            <input type="email" id="contactEmail" placeholder="seu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Assunto</label>
+                            <select id="contactSubject" required>
+                                <option value="">Selecione um assunto</option>
+                                <option value="duvida">Dúvida</option>
+                                <option value="sugestao">Sugestão</option>
+                                <option value="reclamacao">Reclamação</option>
+                                <option value="elogio">Elogio</option>
+                                <option value="parceria">Parceria</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Mensagem</label>
+                            <textarea id="contactMessage" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-icon"><i class="fas fa-utensils"></i></span>
+                        <span class="logo-text">Food<span class="logo-highlight">Express</span></span>
+                    </a>
+                    <p class="footer-description">
+                        O melhor delivery da região. Comida de qualidade, 
+                        entrega rápida e atendimento excepcional. 
+                        Peça agora pelo WhatsApp!
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Início</a></li>
+                        <li><a href="#categorias"><i class="fas fa-chevron-right"></i> Categorias</a></li>
+                        <li><a href="#cardapio"><i class="fas fa-chevron-right"></i> Cardápio</a></li>
+                        <li><a href="#entrega"><i class="fas fa-chevron-right"></i> Área de Entrega</a></li>
+                        <li><a href="#sobre"><i class="fas fa-chevron-right"></i> Sobre Nós</a></li>
+                        <li><a href="#contato"><i class="fas fa-chevron-right"></i> Contato</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Categorias</h4>
+                    <ul class="footer-links">
+                        <li><a href="#cardapio"><i class="fas fa-hamburger"></i> Hambúrgueres</a></li>
+                        <li><a href="#cardapio"><i class="fas fa-pizza-slice"></i> Pizzas</a></li>
+                        <li><a href="#cardapio"><i class="fas fa-fish"></i> Sushi</a></li>
+                        <li><a href="#cardapio"><i class="fas fa-bacon"></i> Massas</a></li>
+                        <li><a href="#cardapio"><i class="fas fa-leaf"></i> Saladas</a></li>
+                        <li><a href="#cardapio"><i class="fas fa-ice-cream"></i> Sobremesas</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-newsletter-text">
+                        Receba ofertas exclusivas e novidades diretamente no seu e-mail.
+                    </p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="newsletter-input-group">
+                            <input type="email" placeholder="Seu e-mail" required>
+                            <button type="submit" aria-label="Inscrever">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="footer-payment">
+                        <h5>Formas de Pagamento</h5>
+                        <div class="payment-icons">
+                            <i class="fab fa-cc-visa"></i>
+                            <i class="fab fa-cc-mastercard"></i>
+                            <i class="fab fa-pix"></i>
+                            <i class="fas fa-barcode"></i>
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FoodExpress. Todos os direitos reservados.</p>
+                <p>Feito com pelo Igor Santos</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BOTÃO WHATSAPP FLUTUANTE ==================== -->
+    <a href="https://wa.me/5561994479651?text=Olá! Gostaria de fazer um pedido no FoodExpress!" 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Fazer pedido via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Faça seu pedido!</span>
+    </a>
+
+    <!-- ==================== BOTÃO VOLTAR AO TOPO ==================== -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ==================== CARRINHO LATERAL ==================== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Seu Carrinho</h3>
+            <button class="cart-close" id="cartClose" aria-label="Fechar carrinho">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty">
+                <i class="fas fa-shopping-basket"></i>
+                <p>Seu carrinho está vazio</p>
+                <span>Adicione itens do cardápio!</span>
+            </div>
+        </div>
+
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-subtotal">
+                <span>Subtotal:</span>
+                <span id="cartSubtotal">R$ 0,00</span>
+            </div>
+            <div class="cart-delivery-fee">
+                <span>Taxa de entrega:</span>
+                <span id="cartDeliveryFee">R$ 5,00</span>
+            </div>
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">R$ 0,00</span>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn" onclick="checkoutWhatsApp()">
+                <i class="fab fa-whatsapp"></i> Finalizar via WhatsApp
+            </button>
+            <button class="btn btn-outline btn-full" id="clearCartBtn" onclick="clearCart()">
+                <i class="fas fa-trash-alt"></i> Limpar Carrinho
+            </button>
+        </div>
+    </aside>
+
+    <!-- ==================== MODAL DO PRODUTO ==================== -->
+    <div class="product-modal-overlay" id="productModalOverlay">
+        <div class="product-modal" id="productModal">
+            <button class="modal-close" id="modalClose" aria-label="Fechar modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <span class="modal-category" id="modalCategory"></span>
+                    <h2 id="modalTitle"></h2>
+                    <div class="modal-rating">
+                        <i class="fas fa-star"></i>
+                        <span id="modalRating"></span>
+                    </div>
+                    <p class="modal-description" id="modalDescription"></p>
+                    <div class="modal-price">
+                        <span id="modalPrice"></span>
+                    </div>
+                    <div class="modal-quantity">
+                        <label>Quantidade:</label>
+                        <div class="quantity-control">
+                            <button class="qty-btn qty-minus" onclick="changeModalQty(-1)">-</button>
+                            <span class="qty-value" id="modalQty">1</span>
+                            <button class="qty-btn qty-plus" onclick="changeModalQty(1)">+</button>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-full" id="modalAddBtn" onclick="addModalToCart()">
+                        <i class="fas fa-cart-plus"></i> Adicionar ao Carrinho
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== NOTIFICAÇÃO TOAST ==================== -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
